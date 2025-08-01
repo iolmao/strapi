@@ -2142,14 +2142,14 @@
     qs "6.11.1"
     sift "16.0.1"
 
-"@strapi/plugin-users-permissions@5.18.1":
-  version "5.18.1"
-  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.18.1.tgz#cbe2a253abd6ffb6ac2df7a72e67377dc99f434c"
-  integrity sha512-rJ0PMszKPtbZgEuG8r/LGL4svX5veky30dKj5V7bz9mJASuyA40ztVsgSXLcO3gC4dajfow7JPqpa4d/FG/YNg==
+"@strapi/plugin-users-permissions@5.20.0":
+  version "5.20.0"
+  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.20.0.tgz#0258c8de6bdc33333e577b3a85ee90339b0c2cf9"
+  integrity sha512-wEH2LVV+0NRL3UlY4Zi2mXVhToSQxUbcEW3zBBgu4Y+Vo/KbEWr9vDZK6ZyibG3MOYn2MMkSYrvxYaM7FBu9nw==
   dependencies:
     "@strapi/design-system" "2.0.0-rc.29"
     "@strapi/icons" "2.0.0-rc.29"
-    "@strapi/utils" "5.18.1"
+    "@strapi/utils" "5.20.0"
     bcryptjs "2.4.3"
     formik "2.4.5"
     grant "^5.4.8"
@@ -2166,6 +2166,7 @@
     react-redux "8.1.3"
     url-join "4.0.1"
     yup "0.32.9"
+    zod "3.25.67"
 
 "@strapi/provider-email-sendmail@5.18.1":
   version "5.18.1"
@@ -2181,6 +2182,14 @@
   integrity sha512-3xeNr0wY/HcCSzvO30SMTHBE4ga3dkSvd5/tOlo1Q83/91RUOdDyHu0oazXKWbI/Y5WdnppGHhI/zKTBUqXekw==
   dependencies:
     "@strapi/utils" "5.18.1"
+    fs-extra "11.2.0"
+
+"@strapi/provider-upload-local@5.20.0":
+  version "5.20.0"
+  resolved "https://registry.yarnpkg.com/@strapi/provider-upload-local/-/provider-upload-local-5.20.0.tgz#949d720baee6727202905dc4b7c931139af0cc91"
+  integrity sha512-RGI+Js6cUMtlOOrZRaDZNpsoS1U1471OWtzls2dTkdrOdXoIhawltKaC4gSfJRCnQxFLLQmcYYt68H2dum19EQ==
+  dependencies:
+    "@strapi/utils" "5.20.0"
     fs-extra "11.2.0"
 
 "@strapi/review-workflows@5.18.1":
@@ -2373,6 +2382,22 @@
     preferred-pm "3.1.2"
     yup "0.32.9"
     zod "3.24.2"
+
+"@strapi/utils@5.20.0":
+  version "5.20.0"
+  resolved "https://registry.yarnpkg.com/@strapi/utils/-/utils-5.20.0.tgz#efe78790b4c964256ca5515d03387f9d04667200"
+  integrity sha512-bSxAULsm/XPLs+9JTiNGL4Ia7HSRoU///8X3WmtuHtyr1bNtA723wvI5osbUdtHvpWZX7EUkG64/k4Bs99KqGw==
+  dependencies:
+    "@sindresorhus/slugify" "1.1.0"
+    date-fns "2.30.0"
+    execa "5.1.1"
+    http-errors "2.0.0"
+    lodash "4.17.21"
+    node-machine-id "1.1.12"
+    p-map "4.0.0"
+    preferred-pm "3.1.2"
+    yup "0.32.9"
+    zod "3.25.67"
 
 "@swc/core-darwin-arm64@1.11.8":
   version "1.11.8"
@@ -9788,7 +9813,12 @@ yup@0.32.9:
     property-expr "^2.0.4"
     toposort "^2.0.2"
 
-zod@3.24.2, zod@^3.19.1:
+zod@3.24.2:
   version "3.24.2"
   resolved "https://registry.yarnpkg.com/zod/-/zod-3.24.2.tgz#8efa74126287c675e92f46871cfc8d15c34372b3"
   integrity sha512-lY7CDW43ECgW9u1TcT3IoXHflywfVqDYze4waEz812jR/bZ8FHDsl7pFQoSZTz5N+2NqRXs8GBwnAwo3ZNxqhQ==
+
+zod@3.25.67, zod@^3.19.1:
+  version "3.25.67"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-3.25.67.tgz#62987e4078e2ab0f63b491ef0c4f33df24236da8"
+  integrity sha512-idA2YXwpCdqUSKRCACDE6ItZD9TZzy3OZMtpfLoh6oPR47lipysRrJfjzMqFxQ3uJuUPyUeWe1r9vLH33xO/Qw==
